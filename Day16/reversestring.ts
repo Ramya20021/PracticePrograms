@@ -1,17 +1,17 @@
-let a:string="Ramya"
+let a:string="ramya"
 
 let b:string[]=a.split("")
 
 let reverse:string=b.reverse().join("")
 
-// if(reverse==a)
-// {
-//     console.log("it's a palindrome string ")
-// }
+if(reverse==a)
+{
+    console.log(reverse+" : is  a palindrome string ")
+}
 
-// else
-// {
-//     console.log("it's  not a palindrome string")
-// }
+else
+{
+    console.log(reverse+"  : is  not a palindrome string")
+}
 
-console.log(reverse)
+//console.log(reverse)
