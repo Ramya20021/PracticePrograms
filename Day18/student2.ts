@@ -5,7 +5,7 @@ class students{
 
     details():void{ //Non static method
 
-        const g:string="Female"
+        const g:string="Female"  //Local Variable
         console.log("The student gender is : "+g)
         console.log("These are the student details")
 
